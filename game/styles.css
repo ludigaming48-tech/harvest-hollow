@@ -1,0 +1,32 @@
+/* Harvest Hollow — page styles for the garden canvas. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #2c4a1e;
+  font-family: Verdana, sans-serif;
+}
+
+.garden-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+}
+
+#game {
+  width: 1280px;
+  height: 800px;
+  background: #6db9ec;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.garden-note {
+  color: #f7e8c8;
+  font-size: 14px;
+  margin: 10px 0 0;
+  text-align: center;
+}
